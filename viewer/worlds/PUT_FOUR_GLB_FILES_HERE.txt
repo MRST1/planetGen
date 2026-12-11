@@ -1,0 +1,8 @@
+The four selected GLB worlds are now included in this directory:
+  world_01.glb
+  world_02.glb
+  world_03.glb
+  world_04.glb
+
+This text file was originally a placement reminder. It remains for provenance,
+but no additional model files are required for the supplied viewer.
